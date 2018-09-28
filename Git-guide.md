@@ -13,4 +13,6 @@
 `git push`
 * To merge the branch to master:
 Go to github and press “new pull request” and specify master ← branch. 
-Pull request must be authorized by testing group to be added to main 
+Pull request must be authorized by testing group to be added to main
+* Check status of git branch
+`git status` 
