@@ -28,12 +28,12 @@ Pull request must be authorized by testing group to be added to main
 * Update branch from main:
 `git pull origin master`
 
-* To add a file to a commit:
-`git add “file”
+* To add a file to a commit for the current branch:
+`git add “file”`
 
 * To create finalize the commit:
 `git commit -m "message"`
-* To push a commit to the branch:
+* To push a commit to the current branch:
 `git push`
 
  
