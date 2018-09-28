@@ -16,3 +16,5 @@ Go to github and press “new pull request” and specify master ← branch.
 Pull request must be authorized by testing group to be added to main
 * Check status of git branch
 `git status` 
+* Copy a branch to a new branch
+`git checkout -b new_branch old_branch`
