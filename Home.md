@@ -14,7 +14,7 @@ Implementation standards: [Link](Implementation-standards)
 
 * Open Eclipse
 * Click _File_ -> _Open Projects from file system_
-* In the _Import Projects from File System..._ wizard, select _Directory_ (between _Import_ and _Source and Archive_)
+* In the _Import Projects from File System..._ wizard, select _Directory_ (between _Import source_ and _Archive_)
 * Navigate to where you cloned CarShare to and expand the _base_ folder
 * Select the _server_ folder and click _Ok_
 
